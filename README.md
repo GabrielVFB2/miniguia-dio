@@ -62,4 +62,4 @@ Para testar meus conhecimentos no futuro usando este mesmo caderno no NotebookLM
 > 💡 *"Explique o conceito de Embeddings como se eu tivesse 10 anos de idade, utilizando um exemplo com brinquedos."*
 
 ---
-*Projeto criado por [Gabriel Victor / gabrielvfb2] para fins de estudo.*
+*Projeto criado por [Gabriel Victor / GabrielVFB2] para fins de estudo.*
